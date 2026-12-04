@@ -3016,6 +3016,13 @@
       "date": "2026-12-26",
       "category": "documentary",
       "image": "/assets/trust2.jpg"
+    },
+    {
+      "name": "The Marvellous Miniature Workshop",
+      "production": "BBC - Early Bird Productions",
+      "date": "2026-12-07",
+      "category": "entertainment",
+      "image": "/assets/marvellous.jpeg"
     }
   ]
 }
