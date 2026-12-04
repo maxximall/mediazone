@@ -3009,6 +3009,13 @@
       "date": "2026-11-27",
       "category": "documentary",
       "image": "/assets/tyson.jpeg"
+    },
+    {
+      "name": "The Trust",
+      "production": "Netflix - 22 Summers",
+      "date": "2026-12-26",
+      "category": "documentary",
+      "image": "/assets/trust2.jpg"
     }
   ]
 }
