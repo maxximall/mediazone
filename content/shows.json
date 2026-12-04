@@ -3023,6 +3023,13 @@
       "date": "2026-12-07",
       "category": "entertainment",
       "image": "/assets/marvellous.jpeg"
+    },
+    {
+      "name": "Epstein Files",
+      "production": "Channel 4 - Lion TV",
+      "date": "2026-12-17",
+      "category": "true-crime",
+      "image": "/assets/epstein-web-2-1920x1080.jpg"
     }
   ]
 }
