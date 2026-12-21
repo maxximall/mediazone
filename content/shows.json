@@ -3044,6 +3044,13 @@
       "date": "2025-12-22",
       "category": "entertainment",
       "image": "/assets/out_of_order_series2.jpg"
+    },
+    {
+      "name": "Murder Next Door",
+      "production": "Sky - Avalon",
+      "date": "2026-11-08",
+      "category": "true-crime",
+      "image": "/assets/murder-next-door.jpeg"
     }
   ]
 }
