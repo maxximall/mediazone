@@ -3058,6 +3058,13 @@
       "date": "2026-12-23",
       "category": "true-crime",
       "image": "/assets/killer-in-my-village.jpeg"
+    },
+    {
+      "name": "Murder Case Series 5",
+      "production": "BBC Scotland - Firecrest Films",
+      "date": "2026-11-09",
+      "category": "true-crime",
+      "image": "/assets/murder-case.jpeg"
     }
   ]
 }
