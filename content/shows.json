@@ -3037,6 +3037,13 @@
       "date": "2026-12-20",
       "category": "entertainment",
       "image": "/assets/dynamo.jpeg"
+    },
+    {
+      "name": "Out of Order Series 2",
+      "production": "Comedy Central - Bango Studios",
+      "date": "2025-12-22",
+      "category": "entertainment",
+      "image": "/assets/out_of_order_series2.jpg"
     }
   ]
 }
