@@ -3100,6 +3100,13 @@
       "date": "2026-12-25",
       "category": "scripted",
       "image": "/assets/p0ppfgpz.jpg"
+    },
+    {
+      "name": "Fallout Shelter",
+      "production": "Amazon Prime - Studio Lambert",
+      "date": "2027-01-13",
+      "category": "game-shows",
+      "image": "/assets/fallout.png"
     }
   ]
 }
