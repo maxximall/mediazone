@@ -3107,6 +3107,13 @@
       "date": "2027-01-13",
       "category": "game-shows",
       "image": "/assets/fallout.png"
+    },
+    {
+      "name": "Teen Mom UK Xmas Special",
+      "production": "Paramount - True North Productions",
+      "date": "2026-12-15",
+      "category": "reality",
+      "image": "/assets/teenmom.jpeg"
     }
   ]
 }
